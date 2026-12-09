@@ -1,0 +1,19 @@
+# Archivos de compilacion
+bin/
+obj/
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo 
+
+# Configuraciones locales
+appsettings.json
+appsettings.Development.json
+
+# Archivos temporales
+*.log
+*.tmp 
+
+# Configuracion local de VS code
+.vscode/
